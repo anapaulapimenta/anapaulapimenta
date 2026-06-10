@@ -4,23 +4,6 @@
 
 Me chamo Ana Paula Pimenta, tenho 23 anos, sou de São Paulo e estou cursando Análise e Desenvolvimento de Sistemas na Unicesumar. Tenho formação em Gestão Empresarial pela FATEC e estou migrando para a área de Análise de Dados.
 
-<p align="left">
-    <a href="https://github.com/anapaulapimenta?tab=repositories">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/anapaulapimenta?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/anapaulapimenta?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/anapaulapimenta?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
-
 ---
 
 ### 🤖 Linguagens e Tecnologias
